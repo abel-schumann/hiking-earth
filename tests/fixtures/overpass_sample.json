@@ -1,0 +1,52 @@
+{
+  "version": 0.6,
+  "generator": "test fixture",
+  "elements": [
+    {
+      "type": "way",
+      "id": 101,
+      "tags": {
+        "highway": "path",
+        "name": "Alpine Test Path",
+        "sac_scale": "demanding_mountain_hiking",
+        "trail_visibility": "bad",
+        "surface": "ground"
+      },
+      "geometry": [
+        {"lat": 45.0000, "lon": 6.0000},
+        {"lat": 45.0010, "lon": 6.0010},
+        {"lat": 45.0020, "lon": 6.0030}
+      ]
+    },
+    {
+      "type": "way",
+      "id": 102,
+      "tags": {
+        "highway": "primary",
+        "name": "Col Road",
+        "ref": "D1",
+        "surface": "asphalt",
+        "lanes": "2"
+      },
+      "geometry": [
+        {"lat": 45.0000, "lon": 6.0040},
+        {"lat": 45.0030, "lon": 6.0050}
+      ]
+    },
+    {
+      "type": "relation",
+      "id": 901,
+      "members": [
+        {"type": "way", "ref": 101, "role": "forward"}
+      ],
+      "tags": {
+        "type": "route",
+        "route": "hiking",
+        "network": "rwn",
+        "name": "Tour du Test",
+        "ref": "TDT",
+        "osmc:symbol": "red:white:red_bar"
+      }
+    }
+  ]
+}

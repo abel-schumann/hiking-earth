@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hiking-earth"
+version = "0.1.0"
+description = "Export OpenStreetMap roads and paths as Elevate-adapted Google Earth KMZ overlays."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Mixed: MIT and CC BY-NC-SA 4.0; see LICENSE and STYLE_LICENSE.md"}
+authors = [{name = "Hiking Earth contributors"}]
+keywords = ["openstreetmap", "google-earth", "kml", "kmz", "hiking"]
+
+[project.scripts]
+hiking-earth = "hiking_earth.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["hiking_earth*"]
